@@ -1,0 +1,1208 @@
+[
+  {
+    "id": 1,
+    "date": "2026-02-24",
+    "time": "23:34:47",
+    "timestamp": "2026-02-24T23:34:47.601309",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 6,
+    "date": "2026-02-24",
+    "time": "23:34:47",
+    "timestamp": "2026-02-24T23:34:47.603308",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 7,
+    "date": "2026-02-24",
+    "time": "23:34:47",
+    "timestamp": "2026-02-24T23:34:47.621313",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 32,
+    "date": "2026-02-24",
+    "time": "23:34:49",
+    "timestamp": "2026-02-24T23:34:49.445882",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 8,
+    "date": "2026-02-24",
+    "time": "23:34:50",
+    "timestamp": "2026-02-24T23:34:50.663029",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 9.8
+  },
+  {
+    "id": 23,
+    "date": "2026-02-24",
+    "time": "23:34:52",
+    "timestamp": "2026-02-24T23:34:52.551257",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 7.8
+  },
+  {
+    "id": 10,
+    "date": "2026-02-24",
+    "time": "23:34:53",
+    "timestamp": "2026-02-24T23:34:53.938938",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 6.9
+  },
+  {
+    "id": 139,
+    "date": "2026-02-24",
+    "time": "23:35:02",
+    "timestamp": "2026-02-24T23:35:02.875915",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 147,
+    "date": "2026-02-24",
+    "time": "23:35:07",
+    "timestamp": "2026-02-24T23:35:07.724081",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 9.6
+  },
+  {
+    "id": 171,
+    "date": "2026-02-24",
+    "time": "23:35:10",
+    "timestamp": "2026-02-24T23:35:10.242363",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 11.5
+  },
+  {
+    "id": 15,
+    "date": "2026-02-24",
+    "time": "23:35:10",
+    "timestamp": "2026-02-24T23:35:10.420120",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 4.0
+  },
+  {
+    "id": 207,
+    "date": "2026-02-24",
+    "time": "23:35:12",
+    "timestamp": "2026-02-24T23:35:12.530608",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 170,
+    "date": "2026-02-24",
+    "time": "23:35:14",
+    "timestamp": "2026-02-24T23:35:14.406949",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 15.0
+  },
+  {
+    "id": 240,
+    "date": "2026-02-24",
+    "time": "23:35:14",
+    "timestamp": "2026-02-24T23:35:14.825395",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 261,
+    "date": "2026-02-24",
+    "time": "23:35:16",
+    "timestamp": "2026-02-24T23:35:16.916318",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 287,
+    "date": "2026-02-24",
+    "time": "23:35:19",
+    "timestamp": "2026-02-24T23:35:19.474142",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 289,
+    "date": "2026-02-24",
+    "time": "23:35:19",
+    "timestamp": "2026-02-24T23:35:19.685579",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 322,
+    "date": "2026-02-24",
+    "time": "23:35:23",
+    "timestamp": "2026-02-24T23:35:23.672332",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 271,
+    "date": "2026-02-24",
+    "time": "23:35:24",
+    "timestamp": "2026-02-24T23:35:24.596839",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 10.5
+  },
+  {
+    "id": 14,
+    "date": "2026-02-24",
+    "time": "23:35:25",
+    "timestamp": "2026-02-24T23:35:25.164771",
+    "vehicle_type": "truck",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 331,
+    "date": "2026-02-24",
+    "time": "23:35:25",
+    "timestamp": "2026-02-24T23:35:25.933761",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 84,
+    "date": "2026-02-24",
+    "time": "23:35:30",
+    "timestamp": "2026-02-24T23:35:30.066896",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 6.6
+  },
+  {
+    "id": 389,
+    "date": "2026-02-24",
+    "time": "23:35:33",
+    "timestamp": "2026-02-24T23:35:33.118897",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 280,
+    "date": "2026-02-24",
+    "time": "23:35:36",
+    "timestamp": "2026-02-24T23:35:36.364979",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 2.5
+  },
+  {
+    "id": 25,
+    "date": "2026-02-24",
+    "time": "23:38:12",
+    "timestamp": "2026-02-24T23:38:12.142998",
+    "vehicle_type": "car",
+    "license_plate": "L656XH",
+    "speed_kmh": 29.8
+  },
+  {
+    "id": 1,
+    "date": "2026-02-24",
+    "time": "23:38:39",
+    "timestamp": "2026-02-24T23:38:39.409216",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 2,
+    "date": "2026-02-24",
+    "time": "23:38:39",
+    "timestamp": "2026-02-24T23:38:39.412222",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 6,
+    "date": "2026-02-24",
+    "time": "23:38:39",
+    "timestamp": "2026-02-24T23:38:39.431736",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 7,
+    "date": "2026-02-24",
+    "time": "23:38:39",
+    "timestamp": "2026-02-24T23:38:39.453737",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 32,
+    "date": "2026-02-24",
+    "time": "23:38:41",
+    "timestamp": "2026-02-24T23:38:41.072170",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 8,
+    "date": "2026-02-24",
+    "time": "23:38:42",
+    "timestamp": "2026-02-24T23:38:42.184795",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 9.8
+  },
+  {
+    "id": 23,
+    "date": "2026-02-24",
+    "time": "23:38:44",
+    "timestamp": "2026-02-24T23:38:44.035307",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 7.8
+  },
+  {
+    "id": 10,
+    "date": "2026-02-24",
+    "time": "23:38:45",
+    "timestamp": "2026-02-24T23:38:45.422037",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 6.9
+  },
+  {
+    "id": 139,
+    "date": "2026-02-24",
+    "time": "23:38:55",
+    "timestamp": "2026-02-24T23:38:55.041439",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 147,
+    "date": "2026-02-24",
+    "time": "23:38:59",
+    "timestamp": "2026-02-24T23:38:59.700086",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 9.6
+  },
+  {
+    "id": 171,
+    "date": "2026-02-24",
+    "time": "23:39:02",
+    "timestamp": "2026-02-24T23:39:02.098970",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 11.5
+  },
+  {
+    "id": 15,
+    "date": "2026-02-24",
+    "time": "23:39:02",
+    "timestamp": "2026-02-24T23:39:02.282995",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 4.0
+  },
+  {
+    "id": 207,
+    "date": "2026-02-24",
+    "time": "23:39:04",
+    "timestamp": "2026-02-24T23:39:04.389770",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 1,
+    "date": "2026-02-24",
+    "time": "23:40:59",
+    "timestamp": "2026-02-24T23:40:59.878405",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 2,
+    "date": "2026-02-24",
+    "time": "23:40:59",
+    "timestamp": "2026-02-24T23:40:59.879403",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 6,
+    "date": "2026-02-24",
+    "time": "23:40:59",
+    "timestamp": "2026-02-24T23:40:59.896404",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 7,
+    "date": "2026-02-24",
+    "time": "23:40:59",
+    "timestamp": "2026-02-24T23:40:59.914419",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 32,
+    "date": "2026-02-24",
+    "time": "23:41:01",
+    "timestamp": "2026-02-24T23:41:01.626408",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 8,
+    "date": "2026-02-24",
+    "time": "23:41:02",
+    "timestamp": "2026-02-24T23:41:02.766214",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 9.8
+  },
+  {
+    "id": 23,
+    "date": "2026-02-24",
+    "time": "23:41:04",
+    "timestamp": "2026-02-24T23:41:04.604939",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 7.8
+  },
+  {
+    "id": 10,
+    "date": "2026-02-24",
+    "time": "23:41:05",
+    "timestamp": "2026-02-24T23:41:05.943614",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 6.9
+  },
+  {
+    "id": 139,
+    "date": "2026-02-24",
+    "time": "23:41:14",
+    "timestamp": "2026-02-24T23:41:14.980979",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 147,
+    "date": "2026-02-24",
+    "time": "23:41:19",
+    "timestamp": "2026-02-24T23:41:19.534473",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 9.6
+  },
+  {
+    "id": 171,
+    "date": "2026-02-24",
+    "time": "23:41:21",
+    "timestamp": "2026-02-24T23:41:21.841244",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 11.5
+  },
+  {
+    "id": 15,
+    "date": "2026-02-24",
+    "time": "23:41:22",
+    "timestamp": "2026-02-24T23:41:22.014104",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 4.0
+  },
+  {
+    "id": 1,
+    "date": "2026-02-24",
+    "time": "23:44:50",
+    "timestamp": "2026-02-24T23:44:50.689614",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 2,
+    "date": "2026-02-24",
+    "time": "23:44:50",
+    "timestamp": "2026-02-24T23:44:50.695347",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 6,
+    "date": "2026-02-24",
+    "time": "23:44:50",
+    "timestamp": "2026-02-24T23:44:50.720153",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 7,
+    "date": "2026-02-24",
+    "time": "23:44:50",
+    "timestamp": "2026-02-24T23:44:50.743162",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 32,
+    "date": "2026-02-24",
+    "time": "23:44:52",
+    "timestamp": "2026-02-24T23:44:52.430487",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 8,
+    "date": "2026-02-24",
+    "time": "23:44:53",
+    "timestamp": "2026-02-24T23:44:53.598148",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 9.8
+  },
+  {
+    "id": 23,
+    "date": "2026-02-24",
+    "time": "23:44:55",
+    "timestamp": "2026-02-24T23:44:55.389445",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 7.8
+  },
+  {
+    "id": 10,
+    "date": "2026-02-24",
+    "time": "23:44:56",
+    "timestamp": "2026-02-24T23:44:56.774057",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 6.9
+  },
+  {
+    "id": 139,
+    "date": "2026-02-24",
+    "time": "23:45:05",
+    "timestamp": "2026-02-24T23:45:05.673120",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 147,
+    "date": "2026-02-24",
+    "time": "23:45:11",
+    "timestamp": "2026-02-24T23:45:11.019192",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 9.6
+  },
+  {
+    "id": 171,
+    "date": "2026-02-24",
+    "time": "23:45:17",
+    "timestamp": "2026-02-24T23:45:17.117729",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 11.5
+  },
+  {
+    "id": 15,
+    "date": "2026-02-24",
+    "time": "23:45:17",
+    "timestamp": "2026-02-24T23:45:17.296443",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 4.0
+  },
+  {
+    "id": 207,
+    "date": "2026-02-24",
+    "time": "23:45:19",
+    "timestamp": "2026-02-24T23:45:19.392692",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 170,
+    "date": "2026-02-24",
+    "time": "23:45:21",
+    "timestamp": "2026-02-24T23:45:21.205554",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 15.0
+  },
+  {
+    "id": 240,
+    "date": "2026-02-24",
+    "time": "23:45:21",
+    "timestamp": "2026-02-24T23:45:21.607590",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 261,
+    "date": "2026-02-24",
+    "time": "23:45:23",
+    "timestamp": "2026-02-24T23:45:23.645774",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 287,
+    "date": "2026-02-24",
+    "time": "23:45:26",
+    "timestamp": "2026-02-24T23:45:26.261342",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 289,
+    "date": "2026-02-24",
+    "time": "23:45:26",
+    "timestamp": "2026-02-24T23:45:26.461371",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 322,
+    "date": "2026-02-24",
+    "time": "23:45:30",
+    "timestamp": "2026-02-24T23:45:30.435446",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 14,
+    "date": "2026-02-24",
+    "time": "23:45:31",
+    "timestamp": "2026-02-24T23:45:31.196541",
+    "vehicle_type": "truck",
+    "license_plate": "N/A",
+    "speed_kmh": 7.3
+  },
+  {
+    "id": 271,
+    "date": "2026-02-24",
+    "time": "23:45:31",
+    "timestamp": "2026-02-24T23:45:31.374557",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 10.5
+  },
+  {
+    "id": 331,
+    "date": "2026-02-24",
+    "time": "23:45:32",
+    "timestamp": "2026-02-24T23:45:32.724134",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 1,
+    "date": "2026-02-24",
+    "time": "23:46:09",
+    "timestamp": "2026-02-24T23:46:09.186258",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 2,
+    "date": "2026-02-24",
+    "time": "23:46:09",
+    "timestamp": "2026-02-24T23:46:09.189261",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 4,
+    "date": "2026-02-24",
+    "time": "23:46:09",
+    "timestamp": "2026-02-24T23:46:09.209260",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 5,
+    "date": "2026-02-24",
+    "time": "23:46:09",
+    "timestamp": "2026-02-24T23:46:09.225258",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 6,
+    "date": "2026-02-24",
+    "time": "23:46:09",
+    "timestamp": "2026-02-24T23:46:09.242262",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 7,
+    "date": "2026-02-24",
+    "time": "23:46:09",
+    "timestamp": "2026-02-24T23:46:09.265259",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 9,
+    "date": "2026-02-24",
+    "time": "23:46:09",
+    "timestamp": "2026-02-24T23:46:09.285632",
+    "vehicle_type": "truck",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 19,
+    "date": "2026-02-24",
+    "time": "23:46:10",
+    "timestamp": "2026-02-24T23:46:10.850923",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 32,
+    "date": "2026-02-24",
+    "time": "23:46:13",
+    "timestamp": "2026-02-24T23:46:13.544108",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 8,
+    "date": "2026-02-24",
+    "time": "23:46:16",
+    "timestamp": "2026-02-24T23:46:16.607975",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 9.8
+  },
+  {
+    "id": 23,
+    "date": "2026-02-24",
+    "time": "23:46:19",
+    "timestamp": "2026-02-24T23:46:19.912712",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 7.8
+  },
+  {
+    "id": 10,
+    "date": "2026-02-24",
+    "time": "23:46:22",
+    "timestamp": "2026-02-24T23:46:22.648530",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 6.9
+  },
+  {
+    "id": 1,
+    "date": "2026-02-24",
+    "time": "23:47:13",
+    "timestamp": "2026-02-24T23:47:13.242113",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 3.3
+  },
+  {
+    "id": 11,
+    "date": "2026-02-24",
+    "time": "23:47:20",
+    "timestamp": "2026-02-24T23:47:20.331365",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 25,
+    "date": "2026-02-24",
+    "time": "23:48:44",
+    "timestamp": "2026-02-24T23:48:44.092350",
+    "vehicle_type": "car",
+    "license_plate": "L656XH",
+    "speed_kmh": 29.8
+  },
+  {
+    "id": 1,
+    "date": "2026-02-24",
+    "time": "23:49:15",
+    "timestamp": "2026-02-24T23:49:15.299862",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 2,
+    "date": "2026-02-24",
+    "time": "23:49:15",
+    "timestamp": "2026-02-24T23:49:15.302867",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 4,
+    "date": "2026-02-24",
+    "time": "23:49:15",
+    "timestamp": "2026-02-24T23:49:15.324870",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 5,
+    "date": "2026-02-24",
+    "time": "23:49:15",
+    "timestamp": "2026-02-24T23:49:15.342380",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 6,
+    "date": "2026-02-24",
+    "time": "23:49:15",
+    "timestamp": "2026-02-24T23:49:15.357383",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 7,
+    "date": "2026-02-24",
+    "time": "23:49:15",
+    "timestamp": "2026-02-24T23:49:15.373380",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 9,
+    "date": "2026-02-24",
+    "time": "23:49:15",
+    "timestamp": "2026-02-24T23:49:15.386380",
+    "vehicle_type": "truck",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 19,
+    "date": "2026-02-24",
+    "time": "23:49:17",
+    "timestamp": "2026-02-24T23:49:17.010985",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 32,
+    "date": "2026-02-24",
+    "time": "23:49:19",
+    "timestamp": "2026-02-24T23:49:19.688087",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 8,
+    "date": "2026-02-24",
+    "time": "23:49:22",
+    "timestamp": "2026-02-24T23:49:22.780032",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 9.8
+  },
+  {
+    "id": 23,
+    "date": "2026-02-24",
+    "time": "23:49:26",
+    "timestamp": "2026-02-24T23:49:26.136390",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 7.8
+  },
+  {
+    "id": 10,
+    "date": "2026-02-24",
+    "time": "23:49:28",
+    "timestamp": "2026-02-24T23:49:28.820594",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 6.9
+  },
+  {
+    "id": 139,
+    "date": "2026-02-24",
+    "time": "23:49:44",
+    "timestamp": "2026-02-24T23:49:44.768902",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "id": 147,
+    "date": "2026-02-24",
+    "time": "23:49:54",
+    "timestamp": "2026-02-24T23:49:54.267436",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 9.6
+  },
+  {
+    "id": 171,
+    "date": "2026-02-24",
+    "time": "23:49:59",
+    "timestamp": "2026-02-24T23:49:59.056411",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 11.5
+  },
+  {
+    "id": 15,
+    "date": "2026-02-24",
+    "time": "23:49:59",
+    "timestamp": "2026-02-24T23:49:59.220919",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": 4.0
+  },
+  {
+    "id": 207,
+    "date": "2026-02-24",
+    "time": "23:50:05",
+    "timestamp": "2026-02-24T23:50:05.469220",
+    "vehicle_type": "car",
+    "license_plate": "N/A",
+    "speed_kmh": "N/A"
+  },
+  {
+    "timestamp": "2026-02-24 23:56:07",
+    "date": "2026-02-24",
+    "time": "23:56:07",
+    "track_id": 38,
+    "vehicle_type": "car",
+    "speed_kmh": 80.6,
+    "license_plate": "L656XH",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-24 23:56:12",
+    "date": "2026-02-24",
+    "time": "23:56:12",
+    "track_id": 63,
+    "vehicle_type": "truck",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-24 23:56:50",
+    "date": "2026-02-24",
+    "time": "23:56:50",
+    "track_id": 1,
+    "vehicle_type": "car",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-24 23:56:50",
+    "date": "2026-02-24",
+    "time": "23:56:50",
+    "track_id": 2,
+    "vehicle_type": "car",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-24 23:56:50",
+    "date": "2026-02-24",
+    "time": "23:56:50",
+    "track_id": 3,
+    "vehicle_type": "car",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-24 23:56:50",
+    "date": "2026-02-24",
+    "time": "23:56:50",
+    "track_id": 5,
+    "vehicle_type": "car",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-24 23:56:50",
+    "date": "2026-02-24",
+    "time": "23:56:50",
+    "track_id": 6,
+    "vehicle_type": "car",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-24 23:56:50",
+    "date": "2026-02-24",
+    "time": "23:56:50",
+    "track_id": 7,
+    "vehicle_type": "car",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-24 23:56:50",
+    "date": "2026-02-24",
+    "time": "23:56:50",
+    "track_id": 9,
+    "vehicle_type": "truck",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-24 23:56:52",
+    "date": "2026-02-24",
+    "time": "23:56:52",
+    "track_id": 20,
+    "vehicle_type": "car",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-24 23:56:57",
+    "date": "2026-02-24",
+    "time": "23:56:57",
+    "track_id": 34,
+    "vehicle_type": "car",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-24 23:56:58",
+    "date": "2026-02-24",
+    "time": "23:56:58",
+    "track_id": 42,
+    "vehicle_type": "car",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-24 23:57:05",
+    "date": "2026-02-24",
+    "time": "23:57:05",
+    "track_id": 8,
+    "vehicle_type": "car",
+    "speed_kmh": 19.8,
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-24 23:57:05",
+    "date": "2026-02-24",
+    "time": "23:57:05",
+    "track_id": 92,
+    "vehicle_type": "car",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-24 23:57:12",
+    "date": "2026-02-24",
+    "time": "23:57:12",
+    "track_id": 23,
+    "vehicle_type": "car",
+    "speed_kmh": 14.6,
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-24 23:57:18",
+    "date": "2026-02-24",
+    "time": "23:57:18",
+    "track_id": 11,
+    "vehicle_type": "car",
+    "speed_kmh": 11.3,
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-24 23:57:51",
+    "date": "2026-02-24",
+    "time": "23:57:51",
+    "track_id": 207,
+    "vehicle_type": "car",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-25 10:24:52",
+    "date": "2026-02-25",
+    "time": "10:24:52",
+    "track_id": 1,
+    "vehicle_type": "car",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-25 10:24:52",
+    "date": "2026-02-25",
+    "time": "10:24:52",
+    "track_id": 2,
+    "vehicle_type": "car",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-25 10:24:52",
+    "date": "2026-02-25",
+    "time": "10:24:52",
+    "track_id": 3,
+    "vehicle_type": "car",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-25 10:24:52",
+    "date": "2026-02-25",
+    "time": "10:24:52",
+    "track_id": 5,
+    "vehicle_type": "car",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-25 10:24:52",
+    "date": "2026-02-25",
+    "time": "10:24:52",
+    "track_id": 6,
+    "vehicle_type": "car",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-25 10:24:52",
+    "date": "2026-02-25",
+    "time": "10:24:52",
+    "track_id": 7,
+    "vehicle_type": "car",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-25 10:24:52",
+    "date": "2026-02-25",
+    "time": "10:24:52",
+    "track_id": 9,
+    "vehicle_type": "truck",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-25 10:24:56",
+    "date": "2026-02-25",
+    "time": "10:24:56",
+    "track_id": 20,
+    "vehicle_type": "car",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-25 10:25:02",
+    "date": "2026-02-25",
+    "time": "10:25:02",
+    "track_id": 34,
+    "vehicle_type": "car",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  },
+  {
+    "timestamp": "2026-02-25 10:25:04",
+    "date": "2026-02-25",
+    "time": "10:25:04",
+    "track_id": 42,
+    "vehicle_type": "car",
+    "speed_kmh": "Unknown",
+    "license_plate": "Not Detected",
+    "zone": "DANGER"
+  }
+]
